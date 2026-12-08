@@ -1,4 +1,74 @@
+<a id="main-page"></a>
+
 # **Comparing men and women penalties in the latest two World Cups and European Championships**
+
+<div class="toc-block">
+
+## Table of contents
+
+- [**Comparing men and women penalties in the latest two World Cups and European Championships**](#comparing-men-and-women-penalties-in-the-latest-two-world-cups-and-european-championships)
+  - [Table of contents](#table-of-contents)
+  - [**Introduction**](#introduction)
+  - [**Comparing all penalties taken**](#comparing-all-penalties-taken)
+    - [**Comparing conversion rate for all penalties**](#comparing-conversion-rate-for-all-penalties)
+    - [**Comparing off target rate for all penalties**](#comparing-off-target-rate-for-all-penalties)
+  - [**Comparing penalties taken in-game**](#comparing-penalties-taken-in-game)
+    - [**Comparing conversion rate for in-game penalties**](#comparing-conversion-rate-for-in-game-penalties)
+    - [**Comparing off target rate for in-game penalties**](#comparing-off-target-rate-for-in-game-penalties)
+    - [**Comparing penalties by in-game time period**](#comparing-penalties-by-in-game-time-period)
+    - [**Comparing penalties by in-game score differential**](#comparing-penalties-by-in-game-score-differential)
+    - [**Combining time period with score differential**](#combining-time-period-with-score-differential)
+      - [First 15 minutes of the game](#first-15-minutes-of-the-game)
+      - [From 15th to 30th minute of 1st half](#from-15th-to-30th-minute-of-1st-half)
+      - [Last 15+ minutes of 1st half](#last-15-minutes-of-1st-half)
+      - [First 15 minutes of 2nd half](#first-15-minutes-of-2nd-half)
+      - [From 60th to 75th minute of 2nd half](#from-60th-to-75th-minute-of-2nd-half)
+      - [Last 15+ minutes of 2nd half](#last-15-minutes-of-2nd-half)
+      - [Extra time](#extra-time)
+  - [**Comparing penalties taken during shootouts**](#comparing-penalties-taken-during-shootouts)
+    - [**Comparing conversion rate for shootout penalties**](#comparing-conversion-rate-for-shootout-penalties)
+    - [**Comparing shooutout results by kick slot**](#comparing-shooutout-results-by-kick-slot)
+    - [**Comparing shootout penalties by kick order**](#comparing-shootout-penalties-by-kick-order)
+    - [**Comparing shootout penalties by kick slot and kick order**](#comparing-shootout-penalties-by-kick-slot-and-kick-order)
+    - [**Comparing shootout penalties by kick slot and kick order and score differential**](#comparing-shootout-penalties-by-kick-slot-and-kick-order-and-score-differential)
+      - [Second Kicking Teams By First Penalies](#second-kicking-teams-by-first-penalies)
+      - [First Kicking Teams By Second Penalties](#first-kicking-teams-by-second-penalties)
+      - [Second Kicking Teams By Second Penalties](#second-kicking-teams-by-second-penalties)
+      - [First Kicking Teams By Third Penalties](#first-kicking-teams-by-third-penalties)
+      - [Second Kicking Teams By Third Penalties](#second-kicking-teams-by-third-penalties)
+      - [First Kicking Teams By Fourth Penalties](#first-kicking-teams-by-fourth-penalties)
+      - [Second Kicking Teams By Fourth Penalties](#second-kicking-teams-by-fourth-penalties)
+      - [First Kicking Teams By Fifth Penalties](#first-kicking-teams-by-fifth-penalties)
+      - [Second Kicking Teams By Fifth Penalties](#second-kicking-teams-by-fifth-penalties)
+      - [Second Kicking Women Teams By Sixth Penalties](#second-kicking-women-teams-by-sixth-penalties)
+      - [Second Kicking Women Teams By Seventh Penalties](#second-kicking-women-teams-by-seventh-penalties)
+  - [**Comparing in-game penalties against shootout penalties**](#comparing-in-game-penalties-against-shootout-penalties)
+    - [**Comparing in-game penalties against shootout penalties for all genders**](#comparing-in-game-penalties-against-shootout-penalties-for-all-genders)
+    - [**Comparing in-game penalties against shootout penalties for men**](#comparing-in-game-penalties-against-shootout-penalties-for-men)
+    - [**Comparing in-game penalties against shootout penalties for women**](#comparing-in-game-penalties-against-shootout-penalties-for-women)
+  - [**Comparing penalties by foot taken**](#comparing-penalties-by-foot-taken)
+    - [**Comparing left-footed penalties**](#comparing-left-footed-penalties)
+      - [Comparing left-footed penalties by conversion rate](#comparing-left-footed-penalties-by-conversion-rate)
+      - [Comparing left-footed penalties by left or right end location - All genders](#comparing-left-footed-penalties-by-left-or-right-end-location---all-genders)
+      - [Comparing left-footed penalties by left or right end location - Men](#comparing-left-footed-penalties-by-left-or-right-end-location---men)
+      - [Comparing left-footed penalties by left or right end location - Women](#comparing-left-footed-penalties-by-left-or-right-end-location---women)
+    - [**Comparing right-footed penalties**](#comparing-right-footed-penalties)
+      - [Comparing right-footed penalties by conversion rate](#comparing-right-footed-penalties-by-conversion-rate)
+      - [Comparing right-footed penalties by left or right end location - All genders](#comparing-right-footed-penalties-by-left-or-right-end-location---all-genders)
+      - [Comparing right-footed penalties by left or right end location - Men](#comparing-right-footed-penalties-by-left-or-right-end-location---men)
+      - [Comparing right-footed penalties by left or right end location - Women](#comparing-right-footed-penalties-by-left-or-right-end-location---women)
+    - [**Comparing left-footed and right-footed penalties**](#comparing-left-footed-and-right-footed-penalties)
+      - [Comparing left against right-footed penalties for all genders](#comparing-left-against-right-footed-penalties-for-all-genders)
+      - [Comparing left against right-footed penalties for men](#comparing-left-against-right-footed-penalties-for-men)
+      - [Comparing left against right-footed penalties for women](#comparing-left-against-right-footed-penalties-for-women)
+  - [**Limitations**](#limitations)
+  - [**Conclusion**](#conclusion)
+
+</div>
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="introduction"></a>
 
 ## **Introduction**
 
@@ -12,15 +82,31 @@ The main goal is to compare whether men take better penalties than women in such
 
 In addition to just looking at the ratios, hypothesis tests, in particular two-proportion z tests for larger samples and Fisher's exact tests for smaller samples, will also be used to find out whether differences in conversion rates are statistically significant for large samples. For all tests, the null hypothesis will be no difference in ratios, while the alternative hypothesis is that there is a difference between the ratios considered.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-all-penalties-taken"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ## **Comparing all penalties taken**
 
 This includes all penalties during normal time and shootouts.
 
-![Men Penalties](./penalty_plots/penalties_men.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_men.png" alt="Men Penalties" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 1: All penalties taken in men's tournaments</em></p>
 
-![Women Penalties](./penalty_plots/penalties_women.png)
+<img src="./penalty_plots/penalties_women.png" alt="Women Penalties" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 2: All penalties taken in women's tournaments</em></p>
+
+</div>
+
+</div>
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-conversion-rate-for-all-penalties"></a>
 
 ### **Comparing conversion rate for all penalties**
 
@@ -42,6 +128,10 @@ A hypothesis test is now performed, with the following result is achieved:
 
 With a high z-statistic, we retain the null hypothesis that the conversion rates are equal. With a Cohen's h of less than 0.2, such differences can be classified as small.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-off-target-rate-for-all-penalties"></a>
+
 ### **Comparing off target rate for all penalties**
 
 Despite less penalties being taken in women tournaments, more of them went off target than those of men. Therefore, another similar hypothesis test is performed, with off target rate being the subject of interest.
@@ -62,17 +152,31 @@ The following result is achieved:
 
 Despite the z-statistic being very close to 0.05, we still retain the null hypothesis that the off target rates are equal. Cohen's h of less than 0.2, despite much closer this time, shows that the difference is small.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-penalties-taken-in-game"></a>
+
 ## **Comparing penalties taken in-game**
 
 Now penalties taken during normal time will be looked further.
 
+<a id="comparing-conversion-rate-for-in-game-penalties"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Comparing conversion rate for in-game penalties**
 
-![Men Penalties In-Game](./penalty_plots/penalties_men_in-game.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_men_in-game.png" alt="Men Penalties In-Game" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 3: All penalties taken in normal time in men's tournaments</em></p>
 
-![Women Penalties In-Game](./penalty_plots/penalties_women_in-game.png)
+<img src="./penalty_plots/penalties_women_in-game.png" alt="Women Penalties In-Game" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 4: Penalties taken in normal time in women's tournaments</em></p>
+
+</div>
+
+</div>
 
 When it comes to in-game penalties, the conversion rate is quite similar of around 70%. Hypothesis testing also show very little difference in such conversion rate, as shown in this result:
 
@@ -90,7 +194,11 @@ When it comes to in-game penalties, the conversion rate is quite similar of arou
 
 Since the z-statistic is very high and the Cohen's h is very low, statistically there is not much difference between men and women penalties in game.
 
-### Comparing off target rate for in-game penalties
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-off-target-rate-for-in-game-penalties"></a>
+
+### **Comparing off target rate for in-game penalties**
 
 As for off target in-game penalties, although women players took 4 less penalties, they shot off target one more time. here is the result of the hypothesis test:
 
@@ -108,7 +216,11 @@ As for off target in-game penalties, although women players took 4 less penaltie
 
 Such differences are too small statistically; therefore, there is not enough evidence to show that women shoot penalties off target at a higher rate than men.
 
-### Comparing penalties by in-game time period
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-penalties-by-in-game-time-period"></a>
+
+### **Comparing penalties by in-game time period**
 
 Next the time period when each penalty was taken is examined, as such differences in time period can affect players' mentality when they come up to the spot.
 
@@ -190,6 +302,10 @@ On the other hand, the reverse trend was observed in the first 15 minutes of the
 
 Similar to the previous result, there is no evidence that the conversion rates for the two genders were different, despite the larger difference in conversion ratios.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-penalties-by-in-game-score-differential"></a>
+
 ### **Comparing penalties by in-game score differential**
 
 Additionally, the score differential before each penalty was taken is examined, as such differentials can also contribute to players' mentality when taking penalties.
@@ -234,13 +350,25 @@ Hypothesis tests will be performed to see if conversion rates were different bet
 
 Both tests show that there are no evidence to prove the hypotheses that the conversion rates for both genders in both scenarios were different.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="combining-time-period-with-score-differential"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Combining time period with score differential**
 
-![Men Penalties In-Game 1st Half By Score State](./penalty_plots/penalties_combined_men_1st_half.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_combined_men_1st_half.png" alt="Men Penalties In-Game 1st Half By Score State" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 9: All penalties taken in 1st half in men's tournaments by score state</em></p>
 
-![Women Penalties In-Game 1st Half By Score State](./penalty_plots/penalties_combined_women_1st_half.png)
+<img src="./penalty_plots/penalties_combined_women_1st_half.png" alt="Women Penalties In-Game 1st Half By Score State" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 10: All penalties taken in 1st half in women's tournaments by score state</em></p>
+
+</div>
+
+</div>
 
 #### First 15 minutes of the game
 
@@ -249,6 +377,8 @@ For both genders, all but one penalty were taken when the score was level, and f
 #### From 15th to 30th minute of 1st half
 
 As for the next 15 minutes of the first half, similar trends can be observed, where most penalties were taken when when it was a tie at the time the penalty was taken, with 3 exceptions that were all converted, including 1 for men when the team was leading by 1, another 1 for men when the team was trailing by 1, and the last 1 for women when the team was leading by 1.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 #### Last 15+ minutes of 1st half
 
@@ -261,11 +391,17 @@ The last 15+ minutes of the first half saw more score states algined with each p
 * For penalties taken when women teams were leading by 1, 4 out of 6 were converted, which returned a conversion rate of 67%, slightly lower than the whole in-game average.
 * 3 penalties were taken when men teams were leading by 2 or more, which were all scored. 2 penalties were taken when women teams were leading by 2 or more, but only 1 was scored.
 
-![Men Penalties In-Game 2nd Half By Score State](./penalty_plots/penalties_combined_men_2nd_half.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_combined_men_2nd_half.png" alt="Men Penalties In-Game 2nd Half By Score State" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:6cm">
 <p style="text-align:center;"><em>Figure 11: All penalties taken in 2nd half in men's tournaments by score state</em></p>
 
-![Women Penalties In-Game 2nd Half By Score State](./penalty_plots/penalties_combined_women_2nd_half.png)
+<img src="./penalty_plots/penalties_combined_women_2nd_half.png" alt="Women Penalties In-Game 2nd Half By Score State" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:6cm">
 <p style="text-align:center;"><em>Figure 12: All penalties taken in 2nd half in women's tournaments by score state</em></p>
+
+</div>
+
+</div>
 
 Initial observations show that no penalties were taken by men teams when they were leading by 2 or more goals. On the other hand, roughly a quarter of penalties taken in women's games were taken when the team was leading by 2 or more goals.
 
@@ -311,17 +447,31 @@ Among the 4 penalties taken during extra time, the only one converted was when t
 
 Both penalties were taken when the score was level, in which the one converted was in the first half of extra time, while the saved one took place in the second half of extra time.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-penalties-taken-during-shootouts"></a>
+
 ## **Comparing penalties taken during shootouts**
 
 In this section, the focus will move to penalties taken during shootouts.
 
+<a id="comparing-conversion-rate-for-shootout-penalties"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Comparing conversion rate for shootout penalties**
 
-![Men Penalties Shootout](./penalty_plots/penalties_men_shootout.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_men_shootout.png" alt="Men Penalties Shootout" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 15: All penalties taken in shooutouts in men's tournaments</em></p>
 
-![Women Penalties Shootout](./penalty_plots/penalties_women_shootout.png)
+<img src="./penalty_plots/penalties_women_shootout.png" alt="Women Penalties Shootout" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 16: Penalties taken in shooutouts in women's tournaments</em></p>
+
+</div>
+
+</div>
 
 67% for men and 61% for women in shootouts create a larger conversion rate difference of 6% than that for all penalties (3%) and in game penalties (0%). Hypothesis testing returns the following results:
 
@@ -355,6 +505,10 @@ However, when it comes to off target shootout penalties, while women shot off ta
 
 The p-value of less than 0.05 means that the null hypothesis is rejected. In other words, there is statistical evidence that women take shootout penalties off target at a higher rate than men. A Cohen's h of higher than 0.2 shows that the difference is more than subtle.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-shooutout-results-by-kick-slot"></a>
+
 ### **Comparing shooutout results by kick slot**
 
 Another important aspect of shooutouts is whether teams take their penalties first or second.
@@ -374,15 +528,27 @@ For men's tournaments, while the two World Cups saw more second kick teams won s
 
 For the 2 times that second kick teams won shootouts in women's games, they both happen in World Cup 2023, where only 1 shootout in that tournament was won by the first kick team. The only shootout in World Cup 2019 was won by the first kick team, while all 3 shootouts in Euro 2025 were all won by the 3 first kick teams. Euro 2022 was the only tournament that did not see any shootouts.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-shootout-penalties-by-kick-order"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Comparing shootout penalties by kick order**
 
 Now conversion rates by  kick order (first penalty, second penalty, third penalty, etc.) will be looked further.
 
-![Men Penalty Shootouts By Kick Order](./penalty_plots/penalties_shootout_order_men.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_shootout_order_men.png" alt="Men Penalty Shootouts By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 20: Men's shootout penalties by kick order</em></p>
 
-![Women Penalty Shootouts By Kick Order](./penalty_plots/penalties_shootout_order_women.png)
+<img src="./penalty_plots/penalties_shootout_order_women.png" alt="Women Penalty Shootouts By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 21: Women's shootout penalties by kick order</em></p>
+
+</div>
+
+</div>
 
 All men's shootouts finished within the first five kicks, while 4 out the women's shootouts ended after 7 kicks, and 1 finished after 10 kicks, which eventually is the record for the most penalties taken during shootouts in all FIFA tournaments.
 
@@ -447,15 +613,29 @@ Hypothesis tests return these results when comparing conversion rates by kick or
 
 All hypothesis tests for all kick orders retained the null hypothesis that the conversion rates are not different between men and women.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-shootout-penalties-by-kick-slot-and-kick-order"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Comparing shootout penalties by kick slot and kick order**
 
 Now conversion rates will be examined with respect to both kick slot and kick order.
 
-![Men Penalty Shootouts First Kick By Kick Order](./penalty_plots/penalties_shootout_first_men.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_shootout_first_men.png" alt="Men Penalty Shootouts First Kick By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 22: Men's shootout penalties by kick order</em></p>
 
-![Men Penalty Shootouts Second Kick By Kick Order](./penalty_plots/penalties_shootout_second_men.png)
+<img src="./penalty_plots/penalties_shootout_second_men.png" alt="Men Penalty Shootouts Second Kick By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 23: Men's shootout penalties by kick order</em></p>
+
+</div>
+
+</div>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 In men's games:
 
@@ -464,11 +644,17 @@ In men's games:
 * First-kick teams converted better for the 4th kick
 * Second-kick teams converted slightly better for the 5th kick
 
-![Women Penalty Shootouts First Kick By Kick Order](./penalty_plots/penalties_shootout_first_women.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_shootout_first_women.png" alt="Women Penalty Shootouts First Kick By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 24: Women's shootout penalties by kick order</em></p>
 
-![Women Penalty Shootouts Second Kick By Kick Order](./penalty_plots/penalties_shootout_second_women.png)
+<img src="./penalty_plots/penalties_shootout_second_women.png" alt="Women Penalty Shootouts Second Kick By Kick Order" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 25: Women's shootout penalties by kick order</em></p>
+
+</div>
+
+</div>
 
 In women's games:
 
@@ -490,6 +676,10 @@ For second-kick teams:
 * The 3rd kick saw men converted a bit better than women
 * The 4th kick saw women converted better than men
 * The 5th kick saw men converted better than women
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-shootout-penalties-by-kick-slot-and-kick-order-and"></a>
 
 ### **Comparing shootout penalties by kick slot and kick order and score differential**
 
@@ -649,7 +839,13 @@ All outcomes of the penalties did not end the shootouts.
 
 Unlike the 6th penalty, all penalties led to the game being ended, except 1 when the team scored the penalty when the first kicking team had already converted.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-in-game-penalties-against-shootout-penalties"></a>
+
 ## **Comparing in-game penalties against shootout penalties**
+
+<a id="comparing-in-game-penalties-against-shootout-penalties-for-a"></a>
 
 ### **Comparing in-game penalties against shootout penalties for all genders**
 
@@ -667,6 +863,10 @@ Unlike the 6th penalty, all penalties led to the game being ended, except 1 when
 
 While in-game penalties were converted at a higher rate than shootout ones with the difference of 6%, hypothesis testing shows that such difference is not statistically important.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-in-game-penalties-against-shootout-penalties-for-m"></a>
+
 ### **Comparing in-game penalties against shootout penalties for men**
 
 **Men — Conversion Rate — In-Game vs Shootout**\
@@ -682,6 +882,10 @@ While in-game penalties were converted at a higher rate than shootout ones with 
 ──────────────────────────────────────────────────
 
 With men's shootout conversion rate higher than all genders' shootout conversion rate, the difference in in-game versus shootout penalties for men became much smaller to only 3.5%, which is also not significant due to the lack of statistical evidence.
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-in-game-penalties-against-shootout-penalties-for-w"></a>
 
 ### **Comparing in-game penalties against shootout penalties for women**
 
@@ -699,17 +903,31 @@ With men's shootout conversion rate higher than all genders' shootout conversion
 
 Unlike men, women's shootout conversion rate was lower than that for all genders. Therefore, the gap was widened to 9.5%, but hypothesis test indicates no evidence that such difference is statistically considerable.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-penalties-by-foot-taken"></a>
+
 ## **Comparing penalties by foot taken**
 
 The next aspect examined in this study is conversion rates by foot.
 
+<a id="comparing-left-footed-penalties"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
 ### **Comparing left-footed penalties**
 
-![Men Penalties Left](./penalty_plots/penalties_men_left_foot.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_men_left_foot.png" alt="Men Penalties Left" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 46: All left-footed penalties taken in men's tournaments</em></p>
 
-![Women Penalties Left](./penalty_plots/penalties_women_left_foot.png)
+<img src="./penalty_plots/penalties_women_left_foot.png" alt="Women Penalties Left" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 47: All left-footed penalties taken in women's tournaments</em></p>
+
+</div>
+
+</div>
 
 #### Comparing left-footed penalties by conversion rate
 
@@ -771,15 +989,27 @@ Men left-footers converted their penalties to the right at a much higher rate th
   Significant (p<.05): No\
 ──────────────────────────────────────────────────
 
-While women left-footers shot to right slightly more times than men, conversion rate to the left was actually higher than to the right of 8%. Similar to previous instances, the null hypothesis that the conversion rates are equal is retained.  
+While women left-footers shot to right slightly more times than men, conversion rate to the left was actually higher than to the right of 8%. Similar to previous instances, the null hypothesis that the conversion rates are equal is retained.
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-right-footed-penalties"></a>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
 
 ### **Comparing right-footed penalties**
 
-![Men Penalties Right](./penalty_plots/penalties_men_right_foot.png)
+<div style="break-inside: avoid; page-break-inside: avoid;">
+
+<img src="./penalty_plots/penalties_men_right_foot.png" alt="Men Penalties Right" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 48: All right-footed penalties taken in men's tournaments</em></p>
 
-![Women Penalties Right](./penalty_plots/penalties_women_right_foot.png)
+<img src="./penalty_plots/penalties_women_right_foot.png" alt="Women Penalties Right" style="display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:8cm">
 <p style="text-align:center;"><em>Figure 49: All right-footed penalties taken in women's tournaments</em></p>
+
+</div>
+
+</div>
 
 #### Comparing right-footed penalties by conversion rate
 
@@ -847,6 +1077,10 @@ Men right-footers shot left almost double the times they shot right, with the co
 
 A similar trend in men right-footers is also observed in women right-footers when it comes to number of times each side was chosen and conversion rate. Despite the difference being slightly larger of 10%, hypothesis test retains the null hypothesis that the conversion rates are not different for each side.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="comparing-left-footed-and-right-footed-penalties"></a>
+
 ### **Comparing left-footed and right-footed penalties**
 
 Further hypothesis tests will be carried out to compare left-footed penalties against right-footed penalties, for both genders, and also within each gender.
@@ -913,12 +1147,20 @@ Conversion rates for left-footers and right-footers were roughly equal for men, 
 
 Similar to men, conversion rates for left-footers and right-footers among women were very similar, as also shown in the hypothesis test.
 
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="limitations"></a>
+
 ## **Limitations**
 
 * Only recent international tournaments are considered in this study. As they do not happen often within players' careers and fans give more attention for these tournaments due to them being congested into shorter periods of time rather than a whole year like most club competitions, the stakes are higher, leading to higher pressures on players to perform. As Statsbomb give an expected goal value of 0.78 for all the penalties, which is likely because of a conversion rate of around 78% of all penalties around the world, while conversion rates for these tournaments where quite lower. Therefore, these results do not represent men and women's penalties efficiencies as a whole, in which data from more tournaments should be obtained, such as friendlies, domestic league competitions from different regions, and continental club championships.
 * For certain comparisons accompanied with hypothesis tests, as the outcome and situation are broken down too thoroughly, the sample sizes were too small to prove whether differences in conversion rates were statistically significant or not. Other tests may have been more appropriate in concluding whether differences in conversion rates are statistically significant.
 * Some players take multiple penalties within the span of the four tournaments considered. Consequently, goalkeepers may have studied such players more carefully, which make such penalties not independent of each other.
 * More studies can be performed on the choice of penalty zones, such as whether more or less players opt for lower zones when taking their penalties, and whether higher zones penalties yield better results.
+
+<div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
+
+<a id="conclusion"></a>
 
 ## **Conclusion**
 

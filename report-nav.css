@@ -1,0 +1,14 @@
+/* Side navigation for the HTML export of the penalties report.
+   On screen the table of contents becomes a panel fixed to the left of every page;
+   in the PDF it stays an ordinary list on the first page. */
+@media screen and (min-width: 900px) {
+  .toc-block {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 290px; box-sizing: border-box;
+    overflow-y: auto; padding: 1rem 1rem 2rem; font-size: 13px; line-height: 1.45;
+    border-right: 1px solid rgba(128, 128, 128, .35); background: rgba(128, 128, 128, .07);
+  }
+  .toc-block h2 { margin: 0 0 .6rem; padding: 0; border: 0; font-size: 1.05rem; }
+  .toc-block ul { margin: .15rem 0; padding-left: 1.05rem; }
+  .toc-block li { margin: .3rem 0; }
+  body { margin-left: 300px; }
+}
