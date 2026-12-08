@@ -272,7 +272,7 @@ The result of the hypothesis test comparing conversion rate between the first 15
   Significant (p<.05): No\
 ──────────────────────────────────────────────────
 
-With a p-value of 0.1335, there is no evidence that the conversion rates were different between the periods considered. 
+With a p-value of 0.1335, there is no evidence that the conversion rates were different between the periods considered.
 
 When it comes to the last 15+ minutes of the first half, men's conversion rate of 81% was much higher than women's of 62%, so a hypothesis test will be performed to see whether such difference is statistically significant.
 
@@ -384,12 +384,12 @@ As for the next 15 minutes of the first half, similar trends can be observed, wh
 
 The last 15+ minutes of the first half saw more score states algined with each penalty. These are the patterns that emerge within this period of time:
 
-* 2 penalties were taken when the taking team was trailing by 2 or more goals, one for each gender. Both were succcessfully converted.
-* Level score still accounted for a high proportion of the penalties for both genders, in which both genders' games saw 2 misses, but much more penalties were taken by men (7 against 4).
-* No penalties were taken by men when their teams were leading by 1. On the other hand, no penalties were taken by women when their teams were trailing by 1.
-* For penalties taken when men teams were trailing by 1, 6 out of 8 were converted, which returned a conversion rate of 75%, higher than the whole in-game average.
-* For penalties taken when women teams were leading by 1, 4 out of 6 were converted, which returned a conversion rate of 67%, slightly lower than the whole in-game average.
-* 3 penalties were taken when men teams were leading by 2 or more, which were all scored. 2 penalties were taken when women teams were leading by 2 or more, but only 1 was scored.
+- 2 penalties were taken when the taking team was trailing by 2 or more goals, one for each gender. Both were succcessfully converted.
+- Level score still accounted for a high proportion of the penalties for both genders, in which both genders' games saw 2 misses, but much more penalties were taken by men (7 against 4).
+- No penalties were taken by men when their teams were leading by 1. On the other hand, no penalties were taken by women when their teams were trailing by 1.
+- For penalties taken when men teams were trailing by 1, 6 out of 8 were converted, which returned a conversion rate of 75%, higher than the whole in-game average.
+- For penalties taken when women teams were leading by 1, 4 out of 6 were converted, which returned a conversion rate of 67%, slightly lower than the whole in-game average.
+- 3 penalties were taken when men teams were leading by 2 or more, which were all scored. 2 penalties were taken when women teams were leading by 2 or more, but only 1 was scored.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 
@@ -409,31 +409,31 @@ Initial observations show that no penalties were taken by men teams when they we
 
 When it comes to the first 15 minutes of the second half, these happened:
 
-* Similar to the last 15+ minutes of the first half, 2 penalties were taken when the taking team was trailing by 2 or more goals, one for each gender. The difference is that the men's penalty was saved, but the women's penalty was converted.
-* All penalties taken when the team was trailing by 1 were converted, with 3 for men and 1 for women.
-* Level score penalties were converted roughly 50% of the time for both genders.
-* Both 2 penalties in women's games were converted when teams were leading by 1. In contrast, only 1 of 3 were converted in men's games when the deficit was similar.
-* All 3 penalties taken by women when their teams were leading by 2 or more were converted.
+- Similar to the last 15+ minutes of the first half, 2 penalties were taken when the taking team was trailing by 2 or more goals, one for each gender. The difference is that the men's penalty was saved, but the women's penalty was converted.
+- All penalties taken when the team was trailing by 1 were converted, with 3 for men and 1 for women.
+- Level score penalties were converted roughly 50% of the time for both genders.
+- Both 2 penalties in women's games were converted when teams were leading by 1. In contrast, only 1 of 3 were converted in men's games when the deficit was similar.
+- All 3 penalties taken by women when their teams were leading by 2 or more were converted.
 
 #### From 60th to 75th minute of 2nd half
 
 With a roughly similar number of penalties in the next 15 minutes as in the first 15 minutes of the second half, these are the patterns that emerged from the penalties taken during this period:
 
-* All penalties taken when the team was trailing by 2 or more were converted, with 2 for men and 1 for women.
-* For penalties taken when the team was trailing by 1, each gender saw 1 penalty missed. For those that went in, there were 1 for men and 2 for women.
-* Similarly, only 1 miss per gender was observed when the score was level. Conversion rates for both genders were higher than when there was an 1-goal deficit, with 2 converted for men and 4 converted for women.
-* Men players converted all 3 penalties when their teams were leading by 1. On the contrary, both 2 penalties were missed by women players in the same situation.
-* Similar to men games, no penalties were observed in women games when teams were leading by 2 or more.
+- All penalties taken when the team was trailing by 2 or more were converted, with 2 for men and 1 for women.
+- For penalties taken when the team was trailing by 1, each gender saw 1 penalty missed. For those that went in, there were 1 for men and 2 for women.
+- Similarly, only 1 miss per gender was observed when the score was level. Conversion rates for both genders were higher than when there was an 1-goal deficit, with 2 converted for men and 4 converted for women.
+- Men players converted all 3 penalties when their teams were leading by 1. On the contrary, both 2 penalties were missed by women players in the same situation.
+- Similar to men games, no penalties were observed in women games when teams were leading by 2 or more.
 
 #### Last 15+ minutes of 2nd half
 
 While for the last 15+ minutes of the second half, as more penalties were taken, more intriguing findings can be concluded:
 
-* When teams were trailing by 2, the conversion rate was just over 50% for both genders, with that of 50% for women and 60% for men.
-* A higher conversion rate was seen when teams were trailing by 1 than when teams were trailing by 2 or more, with 67% conversion rate for men and 75% conversion rate for women.
-* All penalties were converted when teams were equal on goals, with 1 for men and 6 for women.
-* Only 1 penalty was missed by men when their teams were leading by 1, while the other 3 were converted. Conversely, only 1 penalty was converted by women when their teams were leading by 1, while the other 2 did not convert into a goal.
-* As for penalties taken when teams were leading by 2 or more, while none were taken by men, this score state saw the most penalties among the five states considered in women's games. However, conversion rate was rather low, as only 5 out of 9 were converted.
+- When teams were trailing by 2, the conversion rate was just over 50% for both genders, with that of 50% for women and 60% for men.
+- A higher conversion rate was seen when teams were trailing by 1 than when teams were trailing by 2 or more, with 67% conversion rate for men and 75% conversion rate for women.
+- All penalties were converted when teams were equal on goals, with 1 for men and 6 for women.
+- Only 1 penalty was missed by men when their teams were leading by 1, while the other 3 were converted. Conversely, only 1 penalty was converted by women when their teams were leading by 1, while the other 2 did not convert into a goal.
+- As for penalties taken when teams were leading by 2 or more, while none were taken by men, this score state saw the most penalties among the five states considered in women's games. However, conversion rate was rather low, as only 5 out of 9 were converted.
 
 #### Extra time
 
@@ -560,7 +560,6 @@ With regards to the first five kicks, with the exception of the third kick, all 
 
 Hypothesis tests return these results when comparing conversion rates by kick order for the first 5 kicks for men versus women:
 
-
 **Kick Order 1 - Conversion Rate - Men vs Women**\
 [Fisher's Exact — small sample]\
 ──────────────────────────────────────────────────\
@@ -639,10 +638,10 @@ Now conversion rates will be examined with respect to both kick slot and kick or
 
 In men's games:
 
-* First-kick teams converted worse for the first 2 kicks
-* Conversion rates were the same for both teams for the 3rd kick
-* First-kick teams converted better for the 4th kick
-* Second-kick teams converted slightly better for the 5th kick
+- First-kick teams converted worse for the first 2 kicks
+- Conversion rates were the same for both teams for the 3rd kick
+- First-kick teams converted better for the 4th kick
+- Second-kick teams converted slightly better for the 5th kick
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 
@@ -658,24 +657,24 @@ In men's games:
 
 In women's games:
 
-* The 1st, 2nd, 3rd, and 5th kicks saw first-kick teams convert better, in particular the 2nd and 3rd kicks where the differences were substantial
-* The 4th kick was better converted by second-kick teams
-* Conversion rates were the same for the 6th kick for both teams at 75% (3 out of 4)
-* First-kick teams converted 1 more penalty than second-kick teams when it comes to the 7th kick
+- The 1st, 2nd, 3rd, and 5th kicks saw first-kick teams convert better, in particular the 2nd and 3rd kicks where the differences were substantial
+- The 4th kick was better converted by second-kick teams
+- Conversion rates were the same for the 6th kick for both teams at 75% (3 out of 4)
+- First-kick teams converted 1 more penalty than second-kick teams when it comes to the 7th kick
 
 For first-kick teams:
 
-* Conversion rates were quite similar for the 1st kick
-* Women converted the 2nd and 3rd kick better than men
-* Men converted the 4th kick much better than women
-* Men converted the 5th kick slightly better than women
+- Conversion rates were quite similar for the 1st kick
+- Women converted the 2nd and 3rd kick better than men
+- Men converted the 4th kick much better than women
+- Men converted the 5th kick slightly better than women
 
 For second-kick teams:
 
-* Men converted much better than women for the 1st and 2nd kicks
-* The 3rd kick saw men converted a bit better than women
-* The 4th kick saw women converted better than men
-* The 5th kick saw men converted better than women
+- Men converted much better than women for the 1st and 2nd kicks
+- The 3rd kick saw men converted a bit better than women
+- The 4th kick saw women converted better than men
+- The 5th kick saw men converted better than women
 
 <div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
 
@@ -1153,10 +1152,10 @@ Similar to men, conversion rates for left-footers and right-footers among women 
 
 ## **Limitations**
 
-* Only recent international tournaments are considered in this study. As they do not happen often within players' careers and fans give more attention for these tournaments due to them being congested into shorter periods of time rather than a whole year like most club competitions, the stakes are higher, leading to higher pressures on players to perform. As Statsbomb give an expected goal value of 0.78 for all the penalties, which is likely because of a conversion rate of around 78% of all penalties around the world, while conversion rates for these tournaments where quite lower. Therefore, these results do not represent men and women's penalties efficiencies as a whole, in which data from more tournaments should be obtained, such as friendlies, domestic league competitions from different regions, and continental club championships.
-* For certain comparisons accompanied with hypothesis tests, as the outcome and situation are broken down too thoroughly, the sample sizes were too small to prove whether differences in conversion rates were statistically significant or not. Other tests may have been more appropriate in concluding whether differences in conversion rates are statistically significant.
-* Some players take multiple penalties within the span of the four tournaments considered. Consequently, goalkeepers may have studied such players more carefully, which make such penalties not independent of each other.
-* More studies can be performed on the choice of penalty zones, such as whether more or less players opt for lower zones when taking their penalties, and whether higher zones penalties yield better results.
+- Only recent international tournaments are considered in this study. As they do not happen often within players' careers and fans give more attention for these tournaments due to them being congested into shorter periods of time rather than a whole year like most club competitions, the stakes are higher, leading to higher pressures on players to perform. As Statsbomb give an expected goal value of 0.78 for all the penalties, which is likely because of a conversion rate of around 78% of all penalties around the world, while conversion rates for these tournaments where quite lower. Therefore, these results do not represent men and women's penalties efficiencies as a whole, in which data from more tournaments should be obtained, such as friendlies, domestic league competitions from different regions, and continental club championships.
+- For certain comparisons accompanied with hypothesis tests, as the outcome and situation are broken down too thoroughly, the sample sizes were too small to prove whether differences in conversion rates were statistically significant or not. Other tests may have been more appropriate in concluding whether differences in conversion rates are statistically significant.
+- Some players take multiple penalties within the span of the four tournaments considered. Consequently, goalkeepers may have studied such players more carefully, which make such penalties not independent of each other.
+- More studies can be performed on the choice of penalty zones, such as whether more or less players opt for lower zones when taking their penalties, and whether higher zones penalties yield better results.
 
 <div align="right" style="text-align:right;page-break-before:always;break-before:page"><a href="#main-page" style="border:1px solid #FFFFFF;border-radius:6px;padding:4px 12px;text-decoration:none">Back to main page</a></div>
 
